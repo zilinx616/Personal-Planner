@@ -1,0 +1,5 @@
+2026-09-10 | CS101 | Quiz 1
+2026-09-22 | CS101 | Project Proposal
+2026-10-15 | CS101 | Midterm Exam
+2026-11-12 | CS101 | Research Paper Draft
+2026-12-08 | CS101 | Final Project Presentation
